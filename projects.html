@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Youssef Saaf | Web Developer</title>
+  <meta name="description" content="Explore development projects by Youssef Saaf: a sports e-commerce website built with PHP and MySQL, a responsive landing page and a modern dashboard UI.">
+  <meta name="author" content="Youssef Saaf">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#07110c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Youssef Saaf">
+  <meta property="og:description" content="A sports e-commerce store, a responsive landing page and a dashboard UI — built with HTML, CSS, JavaScript, PHP and MySQL.">
+  <meta property="og:image" content="assets/images/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects — Youssef Saaf">
+  <meta name="twitter:description" content="A sports e-commerce store, a responsive landing page and a dashboard UI.">
+  <meta name="twitter:image" content="assets/images/og-cover.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("ysf-theme");
+        document.documentElement.setAttribute("data-theme", saved === "light" || saved === "dark" ? saved : "dark");
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+</head>
+<body id="top" data-page="projects">
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.6-8 12-8 12s-8-6.4-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+  <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol>
+  <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-4 1 1-4Z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5Z"/><circle cx="11" cy="11" r="2"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-5-6-5M12 19h8"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 13h20"/></symbol>
+  <symbol id="i-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.5V16c3 3 9 3 12 0v-4.5M22 9v6"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 5.2a3.5 3.5 0 0 1 0 6.6M17.5 14.3c2.5.6 4 2.7 4 5.7"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.4-5.4A8.5 8.5 0 1 1 21 11.5Z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="m21 8-9-5-9 5 9 5 9-5ZM3 8v8l9 5 9-5V8M12 13v8"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4L22 2Z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.4"/><ellipse cx="12" cy="12" rx="9" ry="3.8"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.4 6.6h.01"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.49-.28-5.11-1.25-5.11-5.54 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.3-2.63 5.25-5.13 5.53.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.55V9h3.57v11.45Z"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47 0 1.46 1.06 2.87 1.21 3.07.15.2 2.09 3.2 5.07 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35ZM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36a9.46 9.46 0 0 1-1.45-5.03c0-5.23 4.26-9.48 9.49-9.48 2.53 0 4.91.99 6.7 2.78a9.42 9.42 0 0 1 2.78 6.71c0 5.23-4.26 9.48-9.49 9.48Zm8.07-17.55A11.36 11.36 0 0 0 12.04.72C5.76.72.66 5.82.66 12.1c0 2 .52 3.96 1.52 5.68L.57 23.7l6.06-1.59a11.35 11.35 0 0 0 5.41 1.38h.01c6.27 0 11.38-5.1 11.38-11.38 0-3.04-1.19-5.9-3.32-8.05Z"/></symbol>
+</svg>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Youssef Saaf — home">
+      <span class="brand-mark">
+        <img src="assets/images/logo-dark.webp" alt="" width="42" height="42">
+      </span>
+      <span class="brand-copy">
+        <span class="brand-name">ysf'sf</span>
+        <span class="brand-sub">portfolio</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="skills.html" data-nav="skills">Skills</a>
+      <a href="projects.html" data-nav="projects" class="is-active" aria-current="page">Projects</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+        <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+        <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+      </button>
+      <a class="btn btn--sm btn--outline header-cta" href="contact.html">
+        Let's talk
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+      </a>
+      <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+        <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html" data-nav="home">Home <span>01</span></a>
+    <a href="about.html" data-nav="about">About <span>02</span></a>
+    <a href="skills.html" data-nav="skills">Skills <span>03</span></a>
+    <a href="projects.html" data-nav="projects" class="is-active" aria-current="page">Projects <span>04</span></a>
+    <a href="contact.html" data-nav="contact">Contact <span>05</span></a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a href="mailto:youssefsaaf2007@gmail.com">youssefsaaf2007@gmail.com</a>
+    <div class="social-row">
+      <a class="social-link" href="https://github.com/Youssefixo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+      </a>
+      <a class="social-link" href="https://www.linkedin.com/in/youssef-saaf-673b96356/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+      </a>
+      <a class="social-link" href="https://www.instagram.com/y0ss6f.saaf.49/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+      </a>
+      <a class="social-link" href="https://wa.me/212721662591" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+      </a>
+    </div>
+  </div>
+</div>
+<div class="nav-scrim" data-nav-scrim hidden></div>
+
+<main id="main">
+  <!-- Page hero -->
+  <section class="page-hero" aria-labelledby="projects-title">
+    <div class="container page-hero__inner">
+      <p class="eyebrow">Projects</p>
+      <h1 id="projects-title">Built from scratch. Shaped by <em>curiosity.</em></h1>
+      <div class="page-hero__foot">
+        <p class="lead">
+          A selection of development projects spanning e-commerce, a responsive landing page and a dashboard interface — each one a chance to connect frontend, backend and design.
+        </p>
+        <div class="page-facts">
+          <div class="page-fact"><span>Projects</span><strong>03 builds</strong></div>
+          <div class="page-fact"><span>Stack</span><strong>HTML · CSS · JS · PHP · MySQL</strong></div>
+          <div class="page-fact"><span>Links</span><strong>Coming soon</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section section--tight" aria-labelledby="projects-grid-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <div class="section-head__copy">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-grid-title">A closer look at the <em>builds.</em></h2>
+          <p>Filter by type, then open any project for its overview, highlights and stack.</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by type" data-reveal>
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
+        <button class="filter-btn" type="button" data-filter="website" aria-pressed="false">Website</button>
+        <button class="filter-btn" type="button" data-filter="dashboard" aria-pressed="false">Dashboard</button>
+        <span class="filter-count" data-project-count aria-live="polite">Showing 3 projects</span>
+      </div>
+
+      <div class="project-grid project-grid--page">
+        <article class="project-card project-card--sports" id="sports-ecommerce" data-category="ecommerce" data-reveal>
+          <div class="project-visual visual-sports">
+  <div class="mock-browser" aria-hidden="true">
+    <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">sports-store / catalog</span></div>
+    <div class="mock-sports">
+      <div class="ms-nav">
+        <div class="ms-logo">PULSE<b>.</b></div>
+        <div class="ms-links"><i></i><i></i><i></i></div>
+        <div class="ms-cart">2</div>
+      </div>
+      <div class="ms-hero">
+        <div class="ms-hero__copy">
+          <small>NEW SEASON / 2026</small>
+          <h4>GEAR UP.<br>SHOW UP.</h4>
+          <span class="ms-cta">Shop collection</span>
+        </div>
+        <div class="ms-ball"><span></span></div>
+      </div>
+      <div class="ms-products">
+        <div class="ms-product">
+          <div class="ms-thumb ms-thumb--tee">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 4 4 7l1.8 4 2.2-1v9h8v-9l2.2 1L20 7l-4.5-3c-.5 2-2.1 3-3.5 3s-3-1-3.5-3Z"/></svg>
+          </div>
+          <div><b>Training Tee</b><s>$29</s></div>
+        </div>
+        <div class="ms-product">
+          <div class="ms-thumb ms-thumb--shoe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16c3-1 5-3 7-6l2 2c2 2 5 2 7 4l2 1v2H3v-3Z"/><path d="M3 18h18M12 13l1.5 2M15 15l1.5 2"/></svg>
+          </div>
+          <div><b>Runner Pro</b><s>$89</s></div>
+        </div>
+        <div class="ms-product">
+          <div class="ms-thumb ms-thumb--ball">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5c3 3.2 3 13.8 0 17M3.5 12h17M5.5 7.2c4 1.8 9 1.8 13 0M5.5 16.8c4-1.8 9-1.8 13 0"/></svg>
+          </div>
+          <div><b>Match Ball</b><s>$24</s></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-no">Project 01</span>
+              <span class="chip">E-commerce website</span>
+            </div>
+            <h3>Sports E-commerce</h3>
+            <p>An online sports store for sportswear and equipment, bringing a product catalog, categories, a shopping cart and database integration into one storefront.</p>
+            <ul class="project-features">
+              <li>Product catalog</li>
+              <li>Categories</li>
+              <li>Shopping cart</li>
+              <li>Database integration</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">PHP</span>
+              <span class="tag">MySQL</span>
+            </div>
+            <div class="project-foot">
+              <span class="project-status">Links not published yet</span>
+              <div class="project-actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-open="sports">
+                  Project details
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card--landing" id="landing-page" data-category="website" data-reveal style="--reveal-delay: 90ms">
+          <div class="project-visual visual-landing">
+  <div class="mock-browser" aria-hidden="true">
+    <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">landing-page / home</span></div>
+    <div class="mock-landing">
+      <div class="ml-nav">
+        <div class="ml-logo"><i></i>northstar</div>
+        <div class="ml-navlinks"><i></i><i></i><i></i><span class="ml-pill">Get started</span></div>
+      </div>
+      <div class="ml-hero">
+        <div class="ml-copy">
+          <span class="ml-eyebrow">Creative workspace</span>
+          <h4>Make room for <em>better ideas.</em></h4>
+          <p>A focused space for teams to plan, shape and ship their next big thing.</p>
+          <div class="ml-actions">
+            <span class="ml-btn">Start free</span>
+            <span class="ml-play"><i>▶</i> See how it works</span>
+          </div>
+        </div>
+        <div class="ml-art">
+          <div class="ml-orb"></div>
+          <div class="ml-card ml-card--one"><i>✓</i> Launch ready</div>
+          <div class="ml-card ml-card--two"><i>↗</i> +48% focus</div>
+        </div>
+      </div>
+      <div class="ml-strip"><span>Plan</span><span>Design</span><span>Build</span><span>Share</span></div>
+    </div>
+  </div>
+</div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-no">Project 02</span>
+              <span class="chip">Website</span>
+            </div>
+            <h3>Landing Page</h3>
+            <p>A modern and responsive landing page built to deliver a clear message with a clean, focused layout.</p>
+            <ul class="project-features">
+              <li>Modern layout</li>
+              <li>Fully responsive</li>
+              <li>Clear call to action</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-foot">
+              <span class="project-status">Links not published yet</span>
+              <div class="project-actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-open="landing">
+                  Project details
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card project-card--dashboard project-card--wide" id="dashboard-ui" data-category="dashboard" data-reveal>
+          <div class="project-visual visual-dashboard">
+  <div class="mock-browser" aria-hidden="true">
+    <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">dashboard / overview</span></div>
+    <div class="mock-dash">
+      <div class="md-side">
+        <div class="md-brand"><i></i>orbit</div>
+        <div class="md-navitem is-active"><i></i>Overview</div>
+        <div class="md-navitem"><i></i>Analytics</div>
+        <div class="md-navitem"><i></i>Projects</div>
+        <div class="md-navitem"><i></i>Reports</div>
+        <div class="md-navitem"><i></i>Settings</div>
+        <div class="md-side__foot">
+          <div class="md-avatar"></div>
+          <div><b>Youssef S.</b><span>Admin</span></div>
+        </div>
+      </div>
+      <div class="md-main">
+        <div class="md-head">
+          <div><h4>Overview</h4><p>A clear view of what matters today.</p></div>
+          <div class="md-head__actions"><i></i><b>+ New report</b></div>
+        </div>
+        <div class="md-stats">
+          <div class="md-stat"><i></i><span>Revenue</span><strong>$24.8k</strong><em>+12.4%</em></div>
+          <div class="md-stat"><i></i><span>Active users</span><strong>8,420</strong><em>+8.1%</em></div>
+          <div class="md-stat"><i></i><span>Conversion</span><strong>4.86%</strong><em>+1.9%</em></div>
+        </div>
+        <div class="md-panels">
+          <div class="md-chart">
+            <div class="md-panel-head"><b>Performance</b><span>Last 30 days</span></div>
+            <svg viewBox="0 0 300 110" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="mdFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#8b7cf6" stop-opacity=".42"/>
+                  <stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 24h300M0 54h300M0 84h300" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+              <path d="M0 92C22 86 32 70 52 74S82 54 102 58 132 42 154 48 186 30 208 36 240 20 262 24 286 12 300 8V110H0Z" fill="url(#mdFill)"/>
+              <path d="M0 92C22 86 32 70 52 74S82 54 102 58 132 42 154 48 186 30 208 36 240 20 262 24 286 12 300 8" fill="none" stroke="#9a87ff" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M0 98C25 94 40 88 60 88S90 78 112 80 145 70 168 74 200 62 230 64 270 54 300 50" fill="none" stroke="#5ee6b0" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
+              <circle cx="208" cy="36" r="4" fill="#0d1728" stroke="#b8a9ff" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <div class="md-bars">
+            <div class="md-panel-head"><b>Traffic</b><span>Weekly</span></div>
+            <div class="md-bar-list">
+              <div class="md-bar" style="--h: 44%"></div>
+              <div class="md-bar" style="--h: 72%"></div>
+              <div class="md-bar" style="--h: 56%"></div>
+              <div class="md-bar" style="--h: 88%"></div>
+              <div class="md-bar" style="--h: 62%"></div>
+              <div class="md-bar" style="--h: 78%"></div>
+            </div>
+            <div class="md-legend"><span><i></i>Direct</span><span><i></i>Organic</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-no">Project 03</span>
+              <span class="chip">Dashboard</span>
+            </div>
+            <h3>Dashboard UI</h3>
+            <p>A modern dashboard interface for displaying and organizing information. The layout groups key figures, trends and navigation into a structure that is quick to scan and easy to work with.</p>
+            <ul class="project-features">
+              <li>Organized information</li>
+              <li>Clear visual hierarchy</li>
+              <li>Modern interface</li>
+              <li>Responsive layout</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-foot">
+              <span class="project-status">Links not published yet</span>
+              <div class="project-actions">
+                <button class="btn btn--primary btn--sm" type="button" data-project-open="dashboard">
+                  Project details
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="project-note" data-reveal>
+        <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <span>The visuals above are custom concept previews created to illustrate each project's direction. Live demo and GitHub links haven't been published yet — they'll be added here as soon as they're available.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="section section--tight" aria-label="Contact">
+    <div class="container">
+      <div class="cta-band" data-reveal>
+  <div class="cta-band__art" aria-hidden="true">
+    <img src="assets/images/logo-dark.webp" alt="" width="1374" height="1145" loading="lazy">
+  </div>
+  <div class="cta-band__content">
+    <p class="eyebrow">Open to what's next</p>
+    <h2>Have something in mind? <em>Let's build it.</em></h2>
+    <p>I'm open to development opportunities, collaborations and real-world projects where I can contribute, learn and grow. Tell me what you're working on.</p>
+    <div class="cta-band__actions">
+      <a class="btn btn--primary btn--lg" href="contact.html">
+        Start a conversation
+        <svg class="icon icon--move" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>
+      </a>
+      <a class="btn btn--outline btn--lg" href="https://wa.me/212721662591" target="_blank" rel="noopener noreferrer">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+        WhatsApp me
+      </a>
+    </div>
+    <a class="cta-band__mail" href="mailto:youssefsaaf2007@gmail.com">
+      <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+      youssefsaaf2007@gmail.com
+    </a>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="icon-btn dialog-close" type="button" data-dialog-close aria-label="Close project details">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Youssef Saaf — home">
+          <span class="brand-mark">
+            <img src="assets/images/logo-dark.webp" alt="" width="42" height="42">
+          </span>
+          <span class="brand-copy">
+            <span class="brand-name">ysf'sf</span>
+            <span class="brand-sub">portfolio</span>
+          </span>
+        </a>
+        <p>Web developer based in Casablanca, building clear, responsive experiences with a designer's eye and a business mindset.</p>
+        <div class="social-row">
+          <a class="social-link" href="https://github.com/Youssefixo" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>
+          </a>
+          <a class="social-link" href="https://www.linkedin.com/in/youssef-saaf-673b96356/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/y0ss6f.saaf.49/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>
+          </a>
+          <a class="social-link" href="https://wa.me/212721662591" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="skills.html">Skills &amp; toolkit</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="assets/Youssef-Saaf-CV.pdf" download>Download CV</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Get in touch</h3>
+        <ul>
+          <li>
+            <a href="mailto:youssefsaaf2007@gmail.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
+              youssefsaaf2007@gmail.com
+            </a>
+          </li>
+          <li>
+            <a href="tel:+212721662591">
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>
+              +212 721 662 591
+            </a>
+          </li>
+          <li>
+            <p>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+              Sidi Bernoussi, Casablanca
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> Youssef Saaf. All rights reserved.</p>
+      <p>Web developer · UI/UX designer · Casablanca</p>
+      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

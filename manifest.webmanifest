@@ -1,0 +1,23 @@
+{
+  "name": "Youssef Saaf — Portfolio",
+  "short_name": "ysf'sf",
+  "description": "Web developer and UI/UX designer based in Casablanca, Morocco.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07110c",
+  "theme_color": "#07110c",
+  "icons": [
+    {
+      "src": "assets/images/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

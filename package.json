@@ -1,0 +1,16 @@
+{
+  "name": "ysf-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal portfolio of Youssef Saaf — web developer and UI/UX designer in Casablanca.",
+  "author": "Youssef Saaf",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/portfolio.test.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
